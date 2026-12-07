@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Demo: all HTML pages include noindex; no production sitemap submitted.
